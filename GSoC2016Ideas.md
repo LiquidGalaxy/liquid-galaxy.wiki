@@ -1,8 +1,8 @@
-#Summer of Code Liquid Galaxy Project Ideas Page
+# Summer of Code Liquid Galaxy Project Ideas Page
 
 <img src='http://lh4.googleusercontent.com/_jn_v5gODYp0/TXs9ZPRUX8I/AAAAAAAABMM/j14uYIzVTR4/s800/sf-pano-1024.jpg' width='800' height='252'>
 
-<h2>What is Liquid Galaxy and the Liquid Galaxy Project?</h2>
+## What is Liquid Galaxy and the Liquid Galaxy Project?
 
 Liquid Galaxy is a remarkable panoramic system that is tremendously compelling. It started off as a Google 20% project to run <a href='http://earth.google.com/'>Google Earth</a> across a small cluster of PC's and it has grown from there! Open source applications such as the MPlayer video player have been extended to run on Liquid Galaxy.<br>
 <br>
@@ -18,28 +18,28 @@ The Liquid Galaxy Project, while making use of Google Earth software, does not d
 </li><li>Experience with Google Earth environment, including KML or other geospatial formats.<br>
 </li><li>Technical experience with other panoramic display or panoramic content systems.</li></ul>
 
-<h3>What resources are available to help you?</h3>
+### What resources are available to help you?
 
 Although we expect students will have enough hardware themselves (or through their school) to develop their project, in some circumstances we may be able to assist with loans of equipment. We can certainly arrange visits to Liquid Galaxy systems if one is in your area.<br>
-<br>
-<h2>Suggested GSoC 2016 Project Ideas</h2>
 
-We have plenty of great things you could work on! Here are our top needs, also make sure to check our complete <a href='https://github.com/LiquidGalaxy/liquid-galaxy/wiki/IdeasPage'>Ideas Page</a>.<br>
-<br>
-<h3>Enabling other applications for Liquid Galaxy</h3>
+## Suggested GSoC 2016 Project Ideas
+
+We have plenty of great things you could work on! Here are our top needs, also make sure to check our complete <a href='IdeasPage'>Ideas Page</a>.<br>
+
+### Enabling other applications for Liquid Galaxy
 
 <img src='http://lh3.googleusercontent.com/_jn_v5gODYp0/TXs78hkdHEI/AAAAAAAABME/ecZRp8djx-o/lg-rig1small.png' align='right'>
 Getting other applications to work on Liquid Galaxy is always valuable to the Galaxy community. A good example of an application we have one our list is the open source virtual globe <a href='http://cesiumjs.org/'>Cesium</a>. If you have experience coding with Cesium or are willing to learn, please talk to us.<br>
 <br>
 <i>Skills: developer experience with an app or engine that could benefit from working on Liquid Galaxy.</i>
 
-<h3>Improving Navigation & Control</h3>
+### Improving Navigation & Control
 
 The primary controller on Liquid Galaxy installations is the 3DConnexion SpaceNavigator, which is a fantastic controller but does take some getting used to.  We are especially keen to see SpaceNavigator control implemented with HTML5 GamePad API and web-based 3D apps like Cesium or even webgl demos.<br>
 <br>
 <i>Skills: JavaScript, trigonometry.</i>
 
-<h3>Improved handling of panoramic content</h3>
+### Improved handling of panoramic content
 
 Liquid Galaxy is a fantastic platform for viewing panoramic image and video content. Our current tools for viewing panoramic content can always benefit from new ideas and features. We are looking for students willing to work software such as <a href='Peruse_a_Rue'>Peruse-a-Rue</a> and <a href='https://github.com/mpetroff/pannellum'>Pannellum</a>.<br>
 <br>
@@ -47,7 +47,7 @@ Liquid Galaxy is a fantastic platform for viewing panoramic image and video cont
 
 <img src='http://lh4.googleusercontent.com/--lzUVe5pJhY/T1lecucI3DI/AAAAAAAACAA/BQ9gl0l3NRs/s400/LG-Tron.jpg' align='right' width='400' height='219'>
 
-<h3>Bringing other applications and system capabilities to Liquid Galaxy</h3>
+### Bringing other applications and system capabilities to Liquid Galaxy
 
 Put on your thinking cap and come up with a novel application for immersive visualisation on Liquid Galaxy! Examples:<br>
 <br>
@@ -61,7 +61,7 @@ Put on your thinking cap and come up with a novel application for immersive visu
 
 <i>Various skills required: JavaScript, Hangout API, HTML5, WebRTC.</i>
 
-<h2>Interested? What you have to do next...</h2>
+## Interested? What you have to do next...
 
 If you want to participate in GSoC either as a student developer or mentor, contact us in our freenode IRC channel, #liquid-galaxy, or email <a href='mailto:lg-gsoc@endpoint.com'>lg-gsoc@endpoint.com</a>.<br>
 <br>
