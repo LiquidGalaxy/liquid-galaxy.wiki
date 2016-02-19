@@ -4,11 +4,11 @@
 
 <h2>What is Liquid Galaxy and the Liquid Galaxy Project?</h2>
 
-Liquid Galaxy is a remarkable panoramic system that is tremendously compelling. It started off as a Google 20% project to run <a href='http://earth.google.com/'>Google Earth</a> coordinated across multiple systems, using COTS (Commodity Off the Shelf) hardware and it has grown from there! Open source applications such as the MPlayer video player have been extended to run on Liquid Galaxy.<br>
+Liquid Galaxy is a remarkable panoramic system that is tremendously compelling. It started off as a Google 20% project to run <a href='http://earth.google.com/'>Google Earth</a> across a small cluster of PC's and it has grown from there! Open source applications such as the MPlayer video player have been extended to run on Liquid Galaxy.<br>
 <br>
-Liquid Galaxy hardware consists of one or more computers driving multiple displays. Liquid Galaxy applications have been developed using a Master/Slave architecture. The view orientation of each slave instance is configured in reference to the view of the master segment. Navigation on the system is done on the master instance and the location on the master is broadcast to the slave instances via UDP. The slave instances, knowing their own locations in reference to the master, then change their views accordingly.<br>
+Liquid Galaxy hardware consists of one or more computers driving multiple displays. Liquid Galaxy applications have been developed using a master/slave architecture. The view orientation of each slave display is configured in reference to the view of the master display. Navigation on the system is done from the master instance and the location on the master is broadcast to the slaves over UDP. The slave instances, knowing their own locations in reference to the master, then change their views accordingly.<br>
 <br>
-The Liquid Galaxy Project, while making use of Google Earth software, does not develop the Google Earth code-base itself. Google Earth is not open source software, although it is free (as in beer). Instead, the Liquid Galaxy Project works on extending the Liquid Galaxy system with open source software both improving its administration and enabling open source applications, so that content of various types can be displayed in the immersive panoramic environment provided.<br>
+The Liquid Galaxy Project, while making use of Google Earth software, does not develop the Google Earth code-base itself. Google Earth is not open source software, although it is free (as in beer). Instead, the Liquid Galaxy Project works on extending the Liquid Galaxy system with open source software both improving its administration and enabling open source applications, so that content of various types can be displayed in the immersive panoramic environment.<br>
 <br>
 <img src='https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png' align='right'>
 <h2>What kinds of skills or experience should you bring?</h2>
@@ -24,9 +24,9 @@ Although we expect students will have enough hardware themselves (or through the
 <br>
 <h2>Suggested GSoC 2016 Project Ideas</h2>
 
-We have plenty of great things you could work on! Here are our top needs, also make sure to check our complete <a href='http://code.google.com/p/liquid-galaxy/wiki/IdeasPage'>Ideas Page</a>.<br>
+We have plenty of great things you could work on! Here are our top needs, also make sure to check our complete <a href='https://github.com/LiquidGalaxy/liquid-galaxy/wiki/IdeasPage'>Ideas Page</a>.<br>
 <br>
-<h3>Enabling other apps for Liquid Galaxy</h3>
+<h3>Enabling other applications for Liquid Galaxy</h3>
 
 <img src='http://lh3.googleusercontent.com/_jn_v5gODYp0/TXs78hkdHEI/AAAAAAAABME/ecZRp8djx-o/lg-rig1small.png' align='right'>
 Getting other applications to work on Liquid Galaxy is always valuable to the Galaxy community. A good example of an application we have one our list is the open source virtual globe <a href='http://cesiumjs.org/'>Cesium</a>. If you have experience coding with Cesium or are willing to learn, please talk to us.<br>
@@ -35,15 +35,13 @@ Getting other applications to work on Liquid Galaxy is always valuable to the Ga
 
 <h3>Improving Navigation & Control</h3>
 
-The primary controller on Liquid Galaxy installations is the 3DConnexion SpaceNavigator, which is a fantastic controller but does take some getting used to.  We are especially keen to see SpaceNavigator control implemented with HTML5 GamePad API and web-based 3D apps like Cesium or even some neat webgl demos.<br>
-<br>
-Solutions: possible 'tweaks' to existing SpaceNavigator controls, MS Kinect, other devices? Modifying ViewSync control data. Perhaps writing a driver or example camera control logic.<br>
+The primary controller on Liquid Galaxy installations is the 3DConnexion SpaceNavigator, which is a fantastic controller but does take some getting used to.  We are especially keen to see SpaceNavigator control implemented with HTML5 GamePad API and web-based 3D apps like Cesium or even webgl demos.<br>
 <br>
 <i>Skills: JavaScript, trigonometry.</i>
 
 <h3>Improved handling of panoramic content</h3>
 
-Liquid Galaxy is a fantastic platform for viewing panoramic image and video content. Our current tools for viewing panoramic content can always benefit from new ideas and features. We are looking for students willing to work software such as <a href='https://code.google.com/p/liquid-galaxy/wiki/Peruse_a_Rue'>Peruse-a-Rue</a> and <a href='https://github.com/mpetroff/pannellum'>Pannellum</a>.<br>
+Liquid Galaxy is a fantastic platform for viewing panoramic image and video content. Our current tools for viewing panoramic content can always benefit from new ideas and features. We are looking for students willing to work software such as <a href='Peruse_a_Rue'>Peruse-a-Rue</a> and <a href='https://github.com/mpetroff/pannellum'>Pannellum</a>.<br>
 <br>
 <i>Skills: a good understanding of panoramic imagery and projections, programming experience in whatever tool you think will get the job done!</i>
 
