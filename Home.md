@@ -14,9 +14,12 @@ The latest public versions of Google Earth for Linux, Mac and Windows all includ
 </li><li><a href='LiquidGalaxyGallery.md'>Gallery</a> of Liquid Galaxy installations, news coverage and events<br>
 </li><li>Liquid Galaxy on <a href='https://plus.google.com/109742523163129859855'>Google+</a></li></ul>
 
-Here is our <a href='GSoC2015Ideas.md'>Google Summer of Code 2015 Ideas Page</a>.<br>
+Here is our <a href='GSoC2016Ideas'>Google Summer of Code 2016 Ideas Page</a>.<br>
 <br>
-For 2014 we hosted five <a href='http://www.google-melange.com/gsoc/homepage/google/gsoc2014'>Summer of Code</a> student projects:<br>
+2015 Summer of Code projects:
+<br>
+<br>
+In 2014 we hosted five <a href='http://www.google-melange.com/gsoc/homepage/google/gsoc2014'>Summer of Code</a> student projects:<br>
 <br>
 <ul><li><a href='http://www.google-melange.com/gsoc/project/details/google/gsoc2014/zooming/5673385510043648'>Zhuming Hao</a>, Chinese Street View for the Peruse-a-Rue application.<br>
 </li><li><a href='http://www.google-melange.com/gsoc/project/details/google/gsoc2014/cdedios/5700735861784576'>Carlos de Dios Felis</a>, video conferencing with multi-parties on Liquid Galaxy.<br>
@@ -29,7 +32,6 @@ In 2013 we hosted four <a href='https://google-melange.appspot.com/gsoc/homepage
 <ul><li><a href='https://google-melange.appspot.com/gsoc/project/google/gsoc2013/yahim91/26002'>Mihai</a> and <a href='https://google-melange.appspot.com/gsoc/project/google/gsoc2013/randywei/8001'>Randy</a> worked on multi-screen video conferencing for Liquid Galaxy.<br>
 </li><li><a href='https://google-melange.appspot.com/gsoc/project/google/gsoc2013/kjl9999/9001'>Joan</a> had a project for accessing OpenDAI geospatial data.<br>
 </li><li><a href='https://google-melange.appspot.com/gsoc/project/google/gsoc2013/asherat/9001'>Ismael</a> worked on benchmarking and performance metrics for Liquid Galaxy systems.</li></ul>
-
 
 In 2012 we hosted three <a href='http://www.google-melange.com/gsoc/org/google/gsoc2012/liquid_galaxy'>Google Summer of Code</a> students:<br>
 <br>
