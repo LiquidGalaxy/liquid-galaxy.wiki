@@ -12,15 +12,20 @@ The latest public versions of Google Earth for Linux, Mac and Windows all includ
 </li><li><a href='MechanicalDesign.md'>Mechanical Design</a> for our custom-built frame<br>
 </li><li><a href='WhereToBuy.md'>Where to buy</a> pre-built Liquid Galaxy components and support<br>
 </li><li><a href='LiquidGalaxyGallery.md'>Gallery</a> of Liquid Galaxy installations, news coverage and events<br>
-</li><li>Liquid Galaxy on <a href='https://plus.google.com/109742523163129859855'>Google+</a></li></ul>
+</li><li>Liquid Galaxy on <a href='https://plus.google.com/109742523163129859855'>Google+</a></li>
+</ul>
 
 Here is our <a href='GSoC2016Ideas'>Google Summer of Code 2016 Ideas Page</a>.<br>
 <br>
-2015 Summer of Code projects:
+Summer of Code student projects for 2015:
 <br>
-<ul><li>Nicholas Verstegen</li>
-<li>Ying</li>
-</ul
+<ul><li><a href="http://www.google-melange.com/gsoc/project/details/google/gsoc2015/jbondia/5750085036015616">Julio Bondia</a> - FAED Display</li>
+<li><a href="http://www.google-melange.com/gsoc/project/details/google/gsoc2015/nverstegen/5685265389584384">Nicholas Verstegen</a> - Panorama Database</li>
+<li><a href="http://www.google-melange.com/gsoc/project/details/google/gsoc2015/niezengying/5676830073815040">Ying Nie</a> - Baidu Street View</li>
+<li><a href="http://www.google-melange.com/gsoc/project/details/google/gsoc2015/hellfish90/5733935958982656">Marc Solé Farré</a> - View Your Data</li>
+<li><a href="http://www.google-melange.com/gsoc/project/details/google/gsoc2015/rafads7/5676830073815040">Rafael Duran</a> - Android Point-of-Interest Controller</li>
+<li><a href="http://www.google-melange.com/gsoc/project/details/google/gsoc2015/rvnth/5733935958982656">Revanth NR</a> - Stellarium</li>
+</ul>
 
 In 2014 we hosted five <a href='http://www.google-melange.com/gsoc/homepage/google/gsoc2014'>Summer of Code</a> student projects:<br>
 <ul><li><a href='http://www.google-melange.com/gsoc/project/details/google/gsoc2014/zooming/5673385510043648'>Zhuming Hao</a>, Chinese Street View for the Peruse-a-Rue application.<br>
