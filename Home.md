@@ -4,14 +4,14 @@ Liquid Galaxy is a cluster of computers running <a href='http://earth.google.com
 <br>
 We built Liquid Galaxy installations in Google offices across the globe, and brought them to over a dozen different conferences.  People liked it so much that we decided to share it.<br>
 <br>
-The latest public versions of Google Earth for Linux, Mac and Windows all include the features that make Liquid Galaxy work.  This site documents how to use them, and all the supporting scripts and configuration files we use.  We even put up the plans for our <a href='MechanicalDesign.md'>custom frame</a>.<br>
+The latest public versions of Google Earth for Linux, Mac and Windows all include the features that make Liquid Galaxy work.  This site documents how to use them, and all the supporting scripts and configuration files we use.  We even put up the plans for our <a href='MechanicalDesign'>custom frame</a>.<br>
 <br>
-<ul><li>QuickStart guide for using view synchronization</li>
-<li>The complete <a href='LiquidGalaxyHOWTO.md'>Liquid Galaxy HOWTO</a></li>
-<li>Using the 3Dconnexion <a href='LinuxSpaceNavigator.md'>SpaceNavigator with Google Earth in Linux</a>
-</li><li><a href='MechanicalDesign.md'>Mechanical Design</a> for our custom-built frame<br>
-</li><li><a href='WhereToBuy.md'>Where to buy</a> pre-built Liquid Galaxy components and support<br>
-</li><li><a href='LiquidGalaxyGallery.md'>Gallery</a> of Liquid Galaxy installations, news coverage and events<br>
+<ul><li><a href='QuickStart'>QuickStart</a> guide for using view synchronization</li>
+<li>The complete <a href='LiquidGalaxyHOWTO'>Liquid Galaxy HOWTO</a></li>
+<li>Using the 3Dconnexion <a href='LinuxSpaceNavigator'>SpaceNavigator with Google Earth in Linux</a>
+</li><li><a href='MechanicalDesign'>Mechanical Design</a> for our custom-built frame<br>
+</li><li><a href='WhereToBuy'>Where to buy</a> pre-built Liquid Galaxy components and support<br>
+</li><li><a href='LiquidGalaxyGallery'>Gallery</a> of Liquid Galaxy installations, news coverage and events<br>
 </li><li>Liquid Galaxy on <a href='https://plus.google.com/109742523163129859855'>Google+</a></li>
 </ul>
 
@@ -45,6 +45,6 @@ In 2012 we hosted three <a href='http://www.google-melange.com/gsoc/org/google/g
 </li><li><a href='http://www.google-melange.com/gsoc/project/google/gsoc2012/zoomin/23001'>Zhumin worked on implementing Liquid Galaxy synchronization with Javascript</a></li></ul>
 
 We are proud to have hosted three <a href='http://www.google-melange.com/gsoc/org/show/google/gsoc2011/liquidgalaxy'>2011 Google Summer of Code</a> students:<br>
-<ul><li><a href='GSoC2011_Android.md'>Reese worked on Android control of Google Earth</a>
-</li><li><a href='GSoC2011_ClusterGL.md'>Paul developed ClusterGL for immersive OpenGL applications</a>
-</li><li><a href='GSoC2011_IrrLicht.md'>Ben added view synchronization to the IrrLicht Engine</a></li></ul>
+<ul><li><a href='GSoC2011_Android'>Reese worked on Android control of Google Earth</a>
+</li><li><a href='GSoC2011_ClusterGL'>Paul developed ClusterGL for immersive OpenGL applications</a>
+</li><li><a href='GSoC2011_IrrLicht'>Ben added view synchronization to the IrrLicht Engine</a></li></ul>
