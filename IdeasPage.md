@@ -18,7 +18,7 @@ Most Liquid Galaxy's are controlled by a SpaceNavigator and a touchscreen.  We'd
 
 Because Liquid Galaxy uses commodity hardware, we're generally limited to flat display technologies. This means we're displaying multiple flat planar views arranged in a cylinder (rectilinear). However most panoramic content publishers use spherical or cylindrical (curvilinear) projections. Displaying this type of content on a Liquid Galaxy requires conversion to multiple planar views. We'd like to see this process automated as much as possible.<br>
 <br>
-<ul><li>How can we get content (live or not) from spherical or panoramic cameras eg. <a href='http://www.ptgrey.com/products/spherical.asp'>Point Grey Lady Bug's</a></li></ul>
+<ul><li>How can we get content (live or not) from spherical or panoramic cameras eg. <a href='https://www.ptgrey.com/360-degree-spherical-camera-systems'>Point Grey Lady Bug's</a></li></ul>
 
 <h3>System, Network and Caching Performance Monitoring</h3>
 
