@@ -18,13 +18,12 @@ Because Liquid Galaxy uses commodity hardware, we're generally limited to flat d
 <br>
 <ul><li>How can we get content (live or not) from spherical or panoramic cameras eg. <a href='https://www.ptgrey.com/360-degree-spherical-camera-systems'>Point Grey Lady Bug's</a></li></ul>
 <br>
-Another way of producing 360 degree panorams and-or point clouds is <a href="https://en.wikipedia.org/wiki/Structure_from_motion">structure from motion</a>. Possible project inthis field could be:<br>
+Another way of producing 360 degree panoramas and-or point clouds is <a href="https://en.wikipedia.org/wiki/Structure_from_motion">structure from motion</a>. Possible project in this field could be:<br>
 <ul>
 <li>Dockerize <a href="https://github.com/mapillary/OpenSfM">OpenSfM</a> or <a href="https://github.com/snavely/bundler_sfm">Bundler</a></li>
-<li>Create simple weg-ui for managing image sequences and results</li>
-<li>Add point clouds viewer for Cesium or use any other web viewer for point clouds (optional)</li>
+<li>Create simple web-gui for managing image sequences and results</li>
+<li>Add point clouds viewer for CesiumJS or use any other web viewer for point clouds (optional)</li>
 </ul>
-
 
 <h3>System, Network and Caching Performance Monitoring</h3>
 
