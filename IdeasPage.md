@@ -4,8 +4,6 @@
 
 A place to list all those cool or wacky ideas you have for Liquid Galaxy rigs. If you have any ideas please send them to the <a href='http://groups.google.com/group/liquid-galaxy'>mailing list</a>.<br>
 <br>
-Note: This page is derived from our <a href='http://code.google.com/p/liquid-galaxy/wiki/GSoC2011'>Google Summer of Code 2011 Ideas Page</a>.<br>
-<br>
 <img src='http://lh3.googleusercontent.com/-2ZZKkuiOkgw/TkeMj1RIODI/AAAAAAAABaI/fhssJNm3k2c/s800/LeapFrogGlobeSmall.jpg' align='right' width='208' height='156'>
 <h3>New Control Devices</h3>
 
