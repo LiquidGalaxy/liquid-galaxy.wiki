@@ -91,23 +91,14 @@ Liquid Galaxy setups are fantastic platforms for showcasing Google layers and da
 <h3>Random Ideas...</h3>
 
 <ul><li>HowTo's for running up Liquid Galaxy on non-Linux platforms.<br>
-</li><li>Setups for using Google Earth Plugin, not just Google Earth Client or a mix of plugin and client.<br>
-</li><li>Build a browser-based mini-Liquid Galaxy using multiple instances of Google Earth Plugin, could be all one machine or across multiple machines. <b>done on UWS Wonderama</b>
-</li><li>Look at configurations to support GE-plugin applications, such as <a href='http://www.planetinaction.com/'>PlanetInAction's</a> Ships, Helicopter, Moon Lander.<br>
-</li><li>Trigger location-based sound effects using a database of geo-located audio for example, the <a href='http://sounds.bl.uk/uksoundmap/index.aspx'>British Library UK Sound Map</a>, <a href='http://soundscapenetwork.org/'>Global Soundscape Network</a>, <a href='http://urbanremix.gatech.edu/'>UrbanRemix</a>, water splash when diving into ocean, sound of the surf when near the coast, etc. Is <a href='http://pumilio.sourceforge.net/'>Pumilio</a> (an open source soundscape manager) able to export KML which is useful in Google Earth?<br>
+</li>
+<li>Trigger location-based sound effects using a database of geo-located audio for example, the <a href='http://sounds.bl.uk/uksoundmap/index.aspx'>British Library UK Sound Map</a>, <a href='http://soundscapenetwork.org/'>Global Soundscape Network</a>, <a href='http://urbanremix.gatech.edu/'>UrbanRemix</a>, water splash when diving into ocean, sound of the surf when near the coast, etc. Is <a href='http://pumilio.sourceforge.net/'>Pumilio</a> (an open source soundscape manager) able to export KML which is useful in Google Earth?<br>
 </li><li>Investigate potential for <a href='http://mumble.sourceforge.net/'>Mumble</a>, <a href='http://www.teamspeak.com/'>TeamSpeak</a> or <a href='http://www.ventrilo.com/'>Ventrilo</a> for surround/3d locating audio in rig as well as for inter-rig voice communication.<br>
 </li><li>Construct a 3D model for calibration of LG rigs. Basically a cylinder with a test pattern, angle of orientation written around it.<br>
 </li><li>Investigate getting Space Navigator working in Javascript. Possible path with 3Dx v10 drivers and Javascript joystick emulation.<br>
 </li><li>Link with and develop a HowTo Guide for geography teachers & school computer clubs.<br>
 </li><li>Further develop real-time in-world Google Earth avatars, currently prototyped using ViewSync->KML. Would be cool for classrooms.<br>
 </li><li>Need some way of benchmarking Liquid Galaxy rig overall performance.<br>
-</li><li>Method/tool to up-convert and play standard Google Earth Tours so they work well on Liquid Galaxy rigs.<br>
-<ul><li>tour control - load/start/pause/speed-up/slow-down/stop/un-load.<br>
-</li><li>automaticplacement of bubble popups and audio around the rig.<br>
-</li><li>timing of elements for good performance, just-in-time loading.<br>
-</li><li>tweaking of elements for immersiveness eg. speed of pans, pano sweeps, use of surround sound.<br>
-</li><li>David Tryse's amazing <a href='http://earth.tryse.net/#KML_files'>Google Earth Tours</a> are good candidates for conversion.<br>
-</li></ul></li><li>Liquid Galaxy graphic for grub bootloader screen.<br>
-</li><li>Use <a href='http://code.google.com/p/clustergl2/'>ClusterGL</a> to setup a flat or curved multi-machine Google Earth wall.<br>
-</li><li>Investigate <a href='http://vvvv.org/documentation/boygrouping-basics'>BoyGrouping</a> for clustered displays when using the <a href='http://vvvv.org/'>vvvv</a> real-time vis toolkit.<br>
+</li>
+<li>Investigate <a href='http://vvvv.org/documentation/boygrouping-basics'>BoyGrouping</a> for clustered displays when using the <a href='http://vvvv.org/'>vvvv</a> real-time vis toolkit.<br>
 </li><li>Check multi-machine rendering with <a href='https://github.com/shiffman/Most-Pixels-Ever/'>Most Pixels Ever</a> and <a href='http://polycode.org/'>Polycode</a>.
