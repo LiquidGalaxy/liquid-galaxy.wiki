@@ -26,12 +26,18 @@ Although we expect students will have enough hardware themselves (or through the
 
 We have plenty of great things you could work on! Here are our top needs, also make sure to check our complete <a href='IdeasPage'>Ideas Page</a>.<br>
 
-### Enabling other applications for Liquid Galaxy
+### Enabling applications for Liquid Galaxy
 
 <img src='http://lh3.googleusercontent.com/_jn_v5gODYp0/TXs78hkdHEI/AAAAAAAABME/ecZRp8djx-o/lg-rig1small.png' align='right'>
 Getting other applications to work on Liquid Galaxy is always valuable to the Galaxy community. A good example of an application we have one our list is the open source virtual globe <a href='http://cesiumjs.org/'>Cesium</a>. If you have experience coding with Cesium or are willing to learn, please talk to us.<br>
 <br>
 <i>Skills: developer experience with an app or engine that could benefit from working on Liquid Galaxy.</i>
+
+### Enabling WebVR apps on Galaxy
+
+VR in the browser is an exciting area of development for immersive visualisation. We can run a browser on each screens of a Galaxy cluster,  a VRDevice wrapper that describe the Galaxy display cluster would be awesome.
+
+<i>Skills: JavaScript and API's, experience with existing WebVR application building.
 
 ### Improving Navigation & Control
 
