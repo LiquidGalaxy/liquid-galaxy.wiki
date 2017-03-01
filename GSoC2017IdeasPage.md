@@ -51,7 +51,7 @@ Liquid Galaxy is a fantastic platform for viewing panoramic image and video cont
 <br>
 <i>Skills: a good understanding of panoramic imagery and projections, programming experience in whatever tool you think will get the job done!</i>
 
-<img src='http://lh4.googleusercontent.com/--lzUVe5pJhY/T1lecucI3DI/AAAAAAAACAA/BQ9gl0l3NRs/s400/LG-Tron.jpg' align='right' width='400' height='219'>
+<img src='https://lh3.googleusercontent.com/ZGQH04lc2mYmw1JEx0Jvwiardw5H6cwrmRhSj75pSKF6r1FRwwYUBUIBnTE6n5uY071XV7__mmVDKdV6B1tEpUQwFNYnt1HBfxiz3Hrqbw99HUFQKVFnht11EkPz70xCtuhFlCi3' align='right' width='400'>
 
 ### Bringing other applications and system capabilities to Liquid Galaxy
 
