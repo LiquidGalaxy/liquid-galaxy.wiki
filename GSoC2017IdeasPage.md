@@ -37,7 +37,7 @@ Getting other applications to work on Liquid Galaxy is always valuable to the Ga
 
 VR in the browser is an exciting area of development for immersive visualisation. We can run a browser on each screen of a Galaxy cluster, a WebVR 'VRDisplay' that described the Galaxy display cluster would be an awesome addition to our software environment. <br>
 <br>
-<i>Skills: JavaScript and API's, experience with existing WebVR application building.
+<i>Skills: JavaScript and API's, experience with WebVR application building.
 
 ### Improving Navigation & Control
 
