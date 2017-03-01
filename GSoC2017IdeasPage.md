@@ -57,6 +57,8 @@ Liquid Galaxy is a fantastic platform for viewing panoramic image and video cont
 
 Put on your thinking cap and come up with a novel application for immersive visualisation on Liquid Galaxy! Examples:<br>
 <br>
+<ul><li>Google will be soon [open-source the Google Earth Enterprise Engine](https://maps-apis.googleblog.com/2017/01/open-sourcing-google-earth-enterprise.html), a project that investigated the opportunities for closely coupling a content server to the Galaxy display would definitely be interesting.</li></ul>
+
 <ul><li>Multi-screen multi-user Google Hangouts. We'd love to see a multi-screen immersive video conferencing running on Liquid Galaxy using Google Hangouts or WebRTC.</li></ul>
 
 <ul><li>Interactive games using Google Earth or Street View environment, geography quiz's, hide and seek games, such as GeoGuessr.</li></ul>
