@@ -33,15 +33,15 @@ Getting other applications to work on Liquid Galaxy is always valuable to the Ga
 <br>
 <i>Skills: developer experience with an app or engine that could benefit from working on Liquid Galaxy.</i>
 
-### Enabling WebVR apps on Galaxy
+### Enabling WebVR for Liquid Galaxy
 
-VR in the browser is an exciting area of development for immersive visualisation. We can run a browser on each screens of a Galaxy cluster,  a VRDevice wrapper that describe the Galaxy display cluster would be awesome.
-
+VR in the browser is an exciting area of development for immersive visualisation. We can run a browser on each screen of a Galaxy cluster, a WebVR 'VRDisplay' that described the Galaxy display cluster would be an awesome addition to our software environment. <br>
+<br>
 <i>Skills: JavaScript and API's, experience with existing WebVR application building.
 
 ### Improving Navigation & Control
 
-The primary controller on Liquid Galaxy installations is the 3DConnexion SpaceNavigator, which is a fantastic controller but does take some getting used to.  We are especially keen to see SpaceNavigator control implemented with HTML5 GamePad API and web-based 3D apps like Cesium or even webgl demos.<br>
+The primary controller on Liquid Galaxy installations is the 3DConnexion SpaceNavigator, which is a fantastic controller but does take some getting used to.  We are especially keen to see SpaceNavigator control implemented with HTML5 GamePad API and web-based 3D apps like Cesium or WebGL demos.<br>
 <br>
 <i>Skills: JavaScript, trigonometry.</i>
 
