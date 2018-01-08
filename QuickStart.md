@@ -138,6 +138,8 @@ lo        Link encap:Local Loopback
 
 The address we want is `172.27.210.255`, in the `Bcast` field for the `eth0` interface, the same interface we used before.
 
+As for the ViewSync/yawOffset values, for example, for a five-machine liquid galaxy, as such lg4 lg5 lg1 lg2 lg3 (where lg1 is the master) , the yawOffset values would be 72 36.5 0 -36.5 -72 respectively. Positive values make the slave machine look to the left of the master's display and negative values make it look to the right. Values can be doubled, tripled and so on depending on the number of screens between the slave machine and the master. 
+
 # When you're done
 
 Once you're done experimenting with the view synchronization features, it's a good idea to turn them off again so that you're not inadvertently sending or receiving view sync messages over the network.  See the [security considerations](SecurityConsiderations.md) for more details.
